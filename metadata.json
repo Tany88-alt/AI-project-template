@@ -1,0 +1,6 @@
+{
+  "name": "Baby Time To Sleep",
+  "description": "Bedtime storytelling exploration, presenting 3 distinctly different design prototypes for parents' bedtime workload reduction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
